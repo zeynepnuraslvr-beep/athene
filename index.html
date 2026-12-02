@@ -1,0 +1,741 @@
+
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="ATHENÉ, tarih, sanat, bilim, edebiyat ve psikolojiyi bir araya getiren interaktif araştırma platformudur.">
+    <meta name="author" content="Zeynep Nur Aslıvar">
+
+    <title>ATHENÉ | Bilginin Sanatı</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="header">
+
+    <div class="logo">
+        <span class="logo-symbol">✧</span>
+        <div>
+            <h1>ATHENÉ</h1>
+            <small>BİLGİNİN SANATI</small>
+        </div>
+    </div>
+
+    <nav class="navigation">
+        <a href="#home" class="nav-link active">Ana Sayfa</a>
+        <a href="#laboratories" class="nav-link">Laboratuvarlar</a>
+        <a href="#simulator" class="nav-link">Simülasyon</a>
+        <a href="#archive" class="nav-link">Araştırma Arşivi</a>
+        <a href="#about" class="nav-link">Hakkımızda</a>
+    </nav>
+
+    <button class="menu-button" id="menuButton" aria-label="Menüyü aç">☰</button>
+
+</header>
+
+
+<main>
+
+<!-- ANA GİRİŞ -->
+
+<section class="hero" id="home">
+
+    <div class="hero-content">
+
+        <div class="author-signature">
+            <span>OLUŞTURAN VE TASARLAYAN</span>
+            <h2>ZEYNEP NUR<br>ASLIVAR</h2>
+            <div class="signature-line"></div>
+        </div>
+
+        <span class="eyebrow">
+            ✧ BİLGİ VE KEŞİF DÜNYASINA HOŞ GELDİNİZ ✧
+        </span>
+
+        <h2>
+            Bilginin<br>
+            <span>Güzelliğini</span> Keşfedin.
+        </h2>
+
+        <p>
+            Medeniyetlerin tarihini keşfedin, sanatın dilini
+            anlayın, insan zihnini inceleyin ve bilimsel
+            gelişmelerin izinde yeni bilgiler edinin.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a href="#laboratories" class="primary-button">
+                Laboratuvarları Keşfet ↗
+            </a>
+
+            <a href="#simulator" class="secondary-button">
+                Simülasyona Gir
+            </a>
+
+        </div>
+
+        <div class="hero-caption">
+            <span>AFRODİT'İN ESTETİĞİ</span>
+            <span>·</span>
+            <span>ATHENA'NIN BİLGELİĞİ</span>
+        </div>
+
+    </div>
+
+    <div class="hero-art">
+        <div class="hero-circle"></div>
+        <div class="hero-decoration">✧</div>
+
+        <div class="hero-quote">
+            <span>BİLGİ BİR SANATTIR</span>
+            <p>Her keşifte yeni bir güzellik.</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- TANIŞMA BÖLÜMÜ -->
+
+<section class="introduction section-padding">
+
+    <div class="section-heading">
+
+        <span class="eyebrow">ATHENÉ'YE HOŞ GELDİNİZ</span>
+
+        <h2>
+            Merakın<br>
+            <span>Bilgelikle</span> Buluştuğu Yer.
+        </h2>
+
+        <p>
+            İnsanlığı tarih, sanat, edebiyat, psikoloji ve
+            bilim aracılığıyla anlamaya adanmış disiplinler
+            arası dijital araştırma ortamı.
+        </p>
+
+    </div>
+
+    <div class="statistics">
+
+        <div class="stat-item">
+            <strong>06</strong>
+            <span>Araştırma Alanı</span>
+        </div>
+
+        <div class="stat-item">
+            <strong>∞</strong>
+            <span>Keşfedilecek Bilgi</span>
+        </div>
+
+        <div class="stat-item">
+            <strong>01</strong>
+            <span>Bilgi Evreni</span>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- LABORATUVARLAR -->
+
+<section class="laboratories section-padding" id="laboratories">
+
+    <div class="section-title">
+
+        <span class="eyebrow">BİLGİ DÜNYAMIZI KEŞFEDİN</span>
+
+        <h2>Araştırma <span>Laboratuvarları</span></h2>
+
+        <p>
+            Altı farklı disiplin, tek bir bilgi evreni.
+        </p>
+
+    </div>
+
+
+    <div class="laboratory-grid">
+
+        <article class="lab-card">
+
+            <div class="lab-number">01</div>
+            <div class="lab-icon">🏛️</div>
+
+            <span class="lab-subtitle">MEDENİYETLERİN İNCELENMESİ</span>
+
+            <h3>Tarih Laboratuvarı</h3>
+
+            <p>
+                Antik medeniyetleri, tarihî olayları,
+                hanedanları, arkeolojiyi ve toplumların
+                tarihsel gelişimini keşfedin.
+            </p>
+
+            <button class="lab-button" data-lab="history">
+                Tarihi Keşfet ↗
+            </button>
+
+        </article>
+
+
+        <article class="lab-card">
+
+            <div class="lab-number">02</div>
+            <div class="lab-icon">🎨</div>
+
+            <span class="lab-subtitle">GÜZELLİĞİN DİLİ</span>
+
+            <h3>Sanat Laboratuvarı</h3>
+
+            <p>
+                Sanat akımlarını, mimariyi, heykeli,
+                resim sanatını ve farklı dönemlerin
+                estetik anlayışlarını inceleyin.
+            </p>
+
+            <button class="lab-button" data-lab="art">
+                Sanatı Keşfet ↗
+            </button>
+
+        </article>
+
+
+        <article class="lab-card">
+
+            <div class="lab-number">03</div>
+            <div class="lab-icon">📖</div>
+
+            <span class="lab-subtitle">KELİMELERİN DÜNYASI</span>
+
+            <h3>Edebiyat Laboratuvarı</h3>
+
+            <p>
+                Dünya klasiklerini, yazarları, felsefi
+                düşünceleri, edebî eserleri ve
+                edebiyat akımlarını keşfedin.
+            </p>
+
+            <button class="lab-button" data-lab="literature">
+                Edebiyatı Keşfet ↗
+            </button>
+
+        </article>
+
+
+        <article class="lab-card">
+
+            <div class="lab-number">04</div>
+            <div class="lab-icon">🧠</div>
+
+            <span class="lab-subtitle">İNSAN ZİHNİNİ ANLAMAK</span>
+
+            <h3>Psikoloji Laboratuvarı</h3>
+
+            <p>
+                Bilişsel süreçleri, insan davranışlarını,
+                sosyal psikolojiyi, algıyı ve bilimsel
+                psikoloji araştırmalarını inceleyin.
+            </p>
+
+            <button class="lab-button" data-lab="psychology">
+                Psikolojiyi Keşfet ↗
+            </button>
+
+        </article>
+
+
+        <article class="lab-card">
+
+            <div class="lab-number">05</div>
+            <div class="lab-icon">⚗️</div>
+
+            <span class="lab-subtitle">BİLİMSEL KEŞİF</span>
+
+            <h3>Bilim Laboratuvarı</h3>
+
+            <p>
+                Astronomi, fizik, kimya, biyoloji,
+                matematik ve bilim tarihindeki
+                önemli gelişmeleri keşfedin.
+            </p>
+
+            <button class="lab-button" data-lab="science">
+                Bilimi Keşfet ↗
+            </button>
+
+        </article>
+
+
+        <article class="lab-card featured-card">
+
+            <div class="lab-number">06</div>
+            <div class="lab-icon">🌍</div>
+
+            <span class="lab-subtitle">ETKİLEŞİMLİ ARAŞTIRMA</span>
+
+            <h3>Medeniyet Simülatörü</h3>
+
+            <p>
+                Tarihsel değişkenleri inceleyin,
+                toplumsal gelişimi gözlemleyin ve
+                varsayımsal medeniyet senaryolarını deneyin.
+            </p>
+
+            <a href="#simulator" class="lab-button">
+    Simülasyona Gir ↗
+</a>
+
+        </article>
+
+    </div>
+
+</section>
+
+
+<!-- MEDENİYET SİMÜLATÖRÜ -->
+
+<section class="simulator-section section-padding" id="simulator">
+
+    <div class="simulator-intro">
+
+        <span class="eyebrow">ETKİLEŞİMLİ DENEYİM</span>
+
+        <h2>Medeniyet <span>Simülatörü</span></h2>
+
+        <p>
+            Bir medeniyetin gelişmesini hangi unsurlar etkiler?
+            Eğitim, ticaret, nüfus ve kültürel gelişim
+            arasındaki ilişkileri matematiksel bir modelle inceleyin.
+        </p>
+
+    </div>
+
+
+    <div class="simulator-panel">
+
+        <div class="simulator-header">
+
+            <div>
+                <span class="simulator-label">ARAŞTIRMA MODELİ 001</span>
+                <h3>Toplumsal Gelişim Modeli</h3>
+            </div>
+
+            <span class="model-status">● HAZIR</span>
+
+        </div>
+
+
+        <div class="simulation-description">
+            Değişkenleri aşağıdaki kaydırma çubuklarıyla
+            düzenleyin ve modelin gelişim puanını gözlemleyin.
+        </div>
+
+
+        <div class="simulation-controls">
+
+            <div class="control-group">
+                <label for="education">
+                    Eğitim Düzeyi
+                    <output id="educationValue">60</output>
+                </label>
+
+                <input type="range" id="education"
+                    min="0" max="100" value="60">
+            </div>
+
+
+            <div class="control-group">
+                <label for="trade">
+                    Ticari Gelişim
+                    <output id="tradeValue">50</output>
+                </label>
+
+                <input type="range" id="trade"
+                    min="0" max="100" value="50">
+            </div>
+
+
+            <div class="control-group">
+                <label for="culture">
+                    Kültürel Gelişim
+                    <output id="cultureValue">70</output>
+                </label>
+
+                <input type="range" id="culture"
+                    min="0" max="100" value="70">
+            </div>
+
+
+            <div class="control-group">
+                <label for="technology">
+                    Teknolojik İlerleme
+                    <output id="technologyValue">45</output>
+                </label>
+
+                <input type="range" id="technology"
+                    min="0" max="100" value="45">
+            </div>
+
+
+            <div class="control-group">
+                <label for="population">
+                    Nüfus İstikrarı
+                    <output id="populationValue">65</output>
+                </label>
+
+                <input type="range" id="population"
+                    min="0" max="100" value="65">
+            </div>
+
+        </div>
+
+
+        <div class="simulation-result">
+
+            <div class="result-heading">
+                <span>MODEL GELİŞİM ENDEKSİ</span>
+                <strong id="score">58</strong>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+
+            <p id="simulationMessage">
+                Medeniyet modeliniz gelişim gösteriyor.
+            </p>
+
+            <p class="model-disclaimer">
+                Eğitim amaçlı matematiksel modeldir.
+                Sonuçlar örnek niteliğindedir ve ölçülmüş
+                tarihsel verileri temsil etmez.
+            </p>
+
+            <button class="primary-button" id="runSimulation">
+                Simülasyonu Başlat ↗
+            </button>
+
+            <button class="reset-button" id="resetSimulation">
+                Değişkenleri Sıfırla
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ARAŞTIRMA ARŞİVİ -->
+
+<section class="archive-section section-padding" id="archive">
+
+    <div class="section-title">
+
+        <span class="eyebrow">BİLGİ KOLEKSİYONU</span>
+
+        <h2>Araştırma <span>Arşivi</span></h2>
+
+        <p>
+            Tarih, sanat, edebiyat ve bilim alanlarındaki
+            araştırma konularını keşfedin.
+        </p>
+
+    </div>
+
+
+    <div class="archive-search">
+
+        <input type="search" id="searchInput"
+            placeholder="Araştırmak istediğiniz konuyu yazın..."
+            aria-label="Araştırma arşivinde ara">
+
+        <button id="searchButton">Ara ↗</button>
+
+    </div>
+
+
+    <div class="archive-filters">
+
+        <button class="filter-button active" data-filter="all">
+            Tüm Konular
+        </button>
+
+        <button class="filter-button" data-filter="history">
+            Tarih
+        </button>
+
+        <button class="filter-button" data-filter="art">
+            Sanat
+        </button>
+
+        <button class="filter-button" data-filter="literature">
+            Edebiyat
+        </button>
+
+        <button class="filter-button" data-filter="psychology">
+            Psikoloji
+        </button>
+
+        <button class="filter-button" data-filter="science">
+            Bilim
+        </button>
+
+    </div>
+
+
+    <div class="archive-grid" id="archiveGrid">
+
+        <article class="archive-card"
+            data-category="history"
+            data-search="rönesans tarih avrupa">
+
+            <span>TARİH · 14.–16. YÜZYIL</span>
+
+            <h3>Rönesans Dönemi</h3>
+
+            <p>
+                Avrupa kültürünü dönüştüren düşünsel,
+                sanatsal ve kültürel hareket.
+            </p>
+
+            <button class="archive-detail" data-topic="renaissance">
+                Araştırmayı Oku ↗
+            </button>
+
+        </article>
+
+
+        <article class="archive-card"
+            data-category="art"
+            data-search="barok resim mimari sanat">
+
+            <span>SANAT · 17. YÜZYIL</span>
+
+            <h3>Barok Sanatı</h3>
+
+            <p>
+                Dramatik kompozisyon, hareket, ışık-gölge
+                ve sanatsal ifade.
+            </p>
+
+            <button class="archive-detail" data-topic="baroque">
+                Araştırmayı Oku ↗
+            </button>
+
+        </article>
+
+
+        <article class="archive-card"
+            data-category="literature"
+            data-search="edebiyat romantizm şiir">
+
+            <span>EDEBİYAT · 18.–19. YÜZYIL</span>
+
+            <h3>Romantizm Akımı</h3>
+
+            <p>
+                Duygu, hayal gücü ve insanın doğayla
+                kurduğu ilişki.
+            </p>
+
+            <button class="archive-detail" data-topic="romanticism">
+                Araştırmayı Oku ↗
+            </button>
+
+        </article>
+
+
+        <article class="archive-card"
+            data-category="psychology"
+            data-search="psikoloji bellek biliş">
+
+            <span>PSİKOLOJİ · BİLİŞ</span>
+
+            <h3>İnsan Belleği</h3>
+
+            <p>
+                Bilişsel psikolojide kodlama, depolama
+                ve hatırlama süreçleri.
+            </p>
+
+            <button class="archive-detail" data-topic="memory">
+                Araştırmayı Oku ↗
+            </button>
+
+        </article>
+
+
+        <article class="archive-card"
+            data-category="science"
+            data-search="astronomi kopernik güneş merkezli">
+
+            <span>BİLİM · ASTRONOMİ</span>
+
+            <h3>Güneş Merkezli Evren Modeli</h3>
+
+            <p>
+                Güneş merkezli astronomik modellerin
+                tarihsel gelişimi.
+            </p>
+
+            <button class="archive-detail" data-topic="heliocentric">
+                Araştırmayı Oku ↗
+            </button>
+
+        </article>
+
+
+        <article class="archive-card"
+            data-category="history"
+            data-search="arkeoloji kazı antik medeniyet">
+
+            <span>TARİH · ARKEOLOJİ</span>
+
+            <h3>Arkeolojik Yöntemler</h3>
+
+            <p>
+                Kazı, tabakalanma ve arkeolojik
+                belgeleme yöntemleri.
+            </p>
+
+            <button class="archive-detail" data-topic="archaeology">
+                Araştırmayı Oku ↗
+            </button>
+
+        </article>
+
+    </div>
+
+
+    <p id="noResults" class="no-results hidden">
+        Aradığınız konuyla eşleşen bir araştırma bulunamadı.
+    </p>
+
+</section>
+
+
+<!-- HAKKIMIZDA -->
+
+<section class="about-section section-padding" id="about">
+
+    <div class="about-content">
+
+        <span class="eyebrow">PROJENİN FELSEFESİ</span>
+
+        <h2>
+            Afrodit'in Güzelliği.<br>
+            <span>Athena'nın Bilgeliği.</span>
+        </h2>
+
+        <p>
+            ATHENÉ; beşerî bilimleri ve doğa bilimlerini
+            bir araya getiren disiplinler arası bir dijital
+            araştırma projesidir.
+
+            Amacı; bilgiyi araştırma, yapılandırılmış
+            içerik ve etkileşimli eğitim simülasyonları
+            aracılığıyla erişilebilir hâle getirmektir.
+        </p>
+
+        <div class="about-principles">
+
+            <div>
+                <strong>01</strong>
+                <span>Bilimsel Doğruluk</span>
+            </div>
+
+            <div>
+                <strong>02</strong>
+                <span>Akademik Kaynaklar</span>
+            </div>
+
+            <div>
+                <strong>03</strong>
+                <span>Etkileşimli Öğrenme</span>
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <div class="about-decoration">
+        <span>Α</span>
+        <small>BİLGELİK · GÜZELLİK · BİLGİ</small>
+    </div>
+
+</section>
+
+</main>
+
+
+<!-- ALT BÖLÜM -->
+
+<footer class="footer">
+
+    <div class="footer-brand">
+        <h2>ATHENÉ ✧</h2>
+        <p>Bilginin Sanatı.</p>
+    </div>
+
+    <div class="footer-links">
+        <a href="#home">Ana Sayfa</a>
+        <a href="#laboratories">Laboratuvarlar</a>
+        <a href="#simulator">Simülasyon</a>
+        <a href="#archive">Araştırma Arşivi</a>
+    </div>
+
+    <p class="copyright">
+        © 2026 ATHENÉ Araştırma Projesi.
+        Eğitim ve akademik araştırma amaçlıdır.
+        <br>
+        Oluşturan ve Tasarlayan: Zeynep Nur Aslıvar
+    </p>
+
+</footer>
+
+
+<!-- ARAŞTIRMA PENCERESİ -->
+
+<div class="modal-overlay" id="modalOverlay" aria-hidden="true">
+
+    <div class="modal-box">
+
+        <button class="modal-close" id="modalClose"
+            aria-label="Kapat">×</button>
+
+        <span class="eyebrow" id="modalCategory">
+            ARAŞTIRMA
+        </span>
+
+        <h2 id="modalTitle">Araştırma Başlığı</h2>
+
+        <div id="modalContent">
+            Araştırma içeriği burada görüntülenecek.
+        </div>
+
+        <button class="primary-button" id="modalDone">
+            Pencereyi Kapat
+        </button>
+
+    </div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
